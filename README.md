@@ -28,7 +28,7 @@ AdaptiveNode is an intelligent IoT-based sensor node that dynamically adjusts it
 
 ## Team
 
-**Team Name:** AdaptiveNode  
+**Team Name:** Atreides 
 **College:** MGIT
 
 ## Project Status
