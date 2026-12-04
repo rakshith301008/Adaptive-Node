@@ -27,7 +27,6 @@ AdaptiveNode is an intelligent IoT-based sensor node that dynamically adjusts it
 5. Wireless Data Transmission
 
 ## Team
-
 **Team Name:** Atreides
 
 **College:** MGIT
